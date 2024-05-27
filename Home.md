@@ -35,7 +35,7 @@
 
 <br>
 
-## 👩🏻‍💻 Contributor
+## 👩🏻‍💻 Contributors
 
 <table>
   <tr>
