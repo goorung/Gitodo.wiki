@@ -1,8 +1,8 @@
 ## 💖 Gitodo
+![image copy 2](https://github.com/goorung/Gitodo/assets/116897060/4a70d390-7865-4cc2-8858-c6c1dd296de3)
 
-<!-- App Image -->
 
-**Gitodo - GitHub + To do**
+**Gitodo - 코드는 Git! 할 일은 Gitodo!**
 
 당신의 GitHub 프로젝트는 잘 관리되고 있나요? <br>
 다양한 레포지토리와 이슈 속에서 중요한 할 일을 놓치고 있지는 않나요? <br>
