@@ -1,6 +1,8 @@
 ## 💖 Gitodo!
 ![image copy 2](https://github.com/goorung/Gitodo/assets/116897060/4a70d390-7865-4cc2-8858-c6c1dd296de3)
 
+<br>
+
 **Gihub와 To do를 합치면? Gitodo!** <br>
 **할 일과 이슈 목록을 한눈에, Gitodo!** <br>
 **당신의 귀여운 개발 도우미, Gitodo!** <br>
