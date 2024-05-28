@@ -15,5 +15,5 @@ A. 만약 GitHub에서 레포지토리를 생성한 적이 없다면, 아래와 
 
 이 외에 다른 문의 사항이 있으시면, 아래 메일로 연락해주세요! 🙂
 
-📮 **goojiong@gmail.com**
+📮 **goojiong@gmail.com** <br>
 📮 **ljh980713@naver.com**
