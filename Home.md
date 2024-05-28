@@ -1,12 +1,13 @@
 ## 💖 Gitodo!
 ![image copy 2](https://github.com/goorung/Gitodo/assets/116897060/4a70d390-7865-4cc2-8858-c6c1dd296de3)
 
+**Gihub와 To do를 합치면? Gitodo! <br>**
+**할 일과 이슈 목록을 한눈에, Gitodo! <br>**
+**당신의 귀여운 개발 도우미, Gitodo!**
 
-**Gitodo - 코드는 Git! 할 일은 Gitodo!**
-
-당신의 GitHub 프로젝트는 잘 관리되고 있나요? <br>
-다양한 레포지토리와 이슈 속에서 중요한 할 일을 놓치고 있지는 않나요? <br>
-지금 바로 **Gitodo!**와 함께 효율적인 개발 라이프를 시작해보세요!
+■ 레포지토리별 할 일 및 이슈 관리 <br>
+■ 내 마음대로 레포지토리 꾸미기 <br>
+■ 깔끔하고 유용한 위젯
 
 <br>
 
